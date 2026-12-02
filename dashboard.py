@@ -521,7 +521,6 @@ elif page == "Results & Analysis":
     ]
 
     st.subheader("Original experimental figures and interpretation")
-    st.caption("The original seven figures are used directly. Their titles are kept outside the image area to prevent heading overlap or clipping.")
     asset_dir = ROOT / "assets" / "naris_figures"
     fallback_dir = RESULTS / "report_figures"
     for i, (filename, heading, explanation) in enumerate(figure_specs):
