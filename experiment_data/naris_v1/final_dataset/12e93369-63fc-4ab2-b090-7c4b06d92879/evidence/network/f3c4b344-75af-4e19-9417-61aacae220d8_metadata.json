@@ -1,0 +1,20 @@
+{
+    "trial_id": "12e93369-63fc-4ab2-b090-7c4b06d92879",
+    "run_id": "0b5e9bb8-afd6-44b8-bd67-bbf66e564ee3",
+    "transfer_id": "f3c4b344-75af-4e19-9417-61aacae220d8",
+    "scenario_id": "S1",
+    "degradation_level": "L4",
+    "source_ip": "192.168.56.20",
+    "destination_ip": "192.168.56.10",
+    "destination_port": 8080,
+    "protocol": "HTTP",
+    "endpoint": "/s1-upload",
+    "filename": "naris_s1_12e93369-63fc-4ab2-b090-7c4b06d92879.txt",
+    "received_bytes": 214,
+    "expected_sha256": "66220399e6132dc8e19f2af6ea7d8c152edb1c17a0a84a0075156792cf211a16",
+    "source_sha256": "66220399e6132dc8e19f2af6ea7d8c152edb1c17a0a84a0075156792cf211a16",
+    "received_sha256": "66220399e6132dc8e19f2af6ea7d8c152edb1c17a0a84a0075156792cf211a16",
+    "integrity_verified": true,
+    "received_at_utc": "2026-11-23T00:26:20.356884+00:00",
+    "stored_file": "/home/kali/NARIS-Lab/evidence/12e93369-63fc-4ab2-b090-7c4b06d92879/network/f3c4b344-75af-4e19-9417-61aacae220d8_naris_s1_12e93369-63fc-4ab2-b090-7c4b06d92879.txt"
+}

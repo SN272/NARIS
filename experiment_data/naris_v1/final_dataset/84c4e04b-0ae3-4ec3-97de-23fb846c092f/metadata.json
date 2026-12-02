@@ -1,0 +1,13 @@
+{
+    "experiment_id": "84c4e04b-0ae3-4ec3-97de-23fb846c092f",
+    "project": "NARIS",
+    "dataset_role": "research_trial",
+    "design_version": "1.0",
+    "status": "planned",
+    "created_at": "2026-11-22T20:21:24.053438+00:00",
+    "scenario_id": "S1",
+    "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+    "degradation_level_id": "L0",
+    "degradation_level_name": "Baseline",
+    "repetition": 3
+}

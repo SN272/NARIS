@@ -1,0 +1,96 @@
+{
+  "trial_id": "43723ac0-043a-46e6-a18b-2520d34c7dc8",
+  "scenario_id": "S1",
+  "degradation_level_id": "L3",
+  "reconstruction_mode": "combined",
+  "generated_at_utc": "2026-11-23T02:23:36.462296+00:00",
+  "event_count": 5,
+  "events": [
+    {
+      "action": "create_test_file",
+      "timestamp": "2026-11-23T00:14:23.8521777Z",
+      "host": "NARIS-Windows",
+      "process": {
+        "pid": 1508,
+        "name": "powershell.exe",
+        "actual_host": "NARIS-WIN"
+      },
+      "resource": {
+        "path": "C:\\NARIS-Lab\\S1\\43723ac0-043a-46e6-a18b-2520d34c7dc8\\naris_s1_43723ac0-043a-46e6-a18b-2520d34c7dc8.txt",
+        "sha256": "7ab9c198c4fadf95d729386ae258ff06bd5a30fb8c2ad4fc56e5311280793fcb",
+        "bytes": 214
+      },
+      "outcome": "success",
+      "evidence_source": "host_degraded_envelope",
+      "source_sequence": 1
+    },
+    {
+      "action": "access_file",
+      "timestamp": "2026-11-23T00:14:23.8521777Z",
+      "host": "NARIS-Windows",
+      "process": {
+        "pid": 1508,
+        "name": "powershell.exe",
+        "actual_host": "NARIS-WIN"
+      },
+      "resource": {
+        "path": "C:\\NARIS-Lab\\S1\\43723ac0-043a-46e6-a18b-2520d34c7dc8\\naris_s1_43723ac0-043a-46e6-a18b-2520d34c7dc8.txt",
+        "length": 214
+      },
+      "outcome": "success",
+      "evidence_source": "host_degraded_envelope",
+      "source_sequence": 2
+    },
+    {
+      "action": "read_file",
+      "timestamp": "2026-11-23T00:14:23.8841979Z",
+      "host": "NARIS-Windows",
+      "process": {
+        "pid": 1508,
+        "name": "powershell.exe",
+        "actual_host": "NARIS-WIN"
+      },
+      "resource": {
+        "path": "C:\\NARIS-Lab\\S1\\43723ac0-043a-46e6-a18b-2520d34c7dc8\\naris_s1_43723ac0-043a-46e6-a18b-2520d34c7dc8.txt",
+        "sha256": "7ab9c198c4fadf95d729386ae258ff06bd5a30fb8c2ad4fc56e5311280793fcb",
+        "bytes": 214
+      },
+      "outcome": "success",
+      "evidence_source": "host_degraded_envelope",
+      "source_sequence": 3
+    },
+    {
+      "action": "transfer_file",
+      "timestamp": "2026-11-23T00:14:24.7073105Z",
+      "host": "NARIS-Windows",
+      "process": {
+        "pid": 1508,
+        "name": "powershell.exe",
+        "actual_host": "NARIS-WIN"
+      },
+      "resource": {
+        "destination": "http://192.168.56.10:8080/s1-upload",
+        "sha256": "7ab9c198c4fadf95d729386ae258ff06bd5a30fb8c2ad4fc56e5311280793fcb",
+        "filename": "naris_s1_43723ac0-043a-46e6-a18b-2520d34c7dc8.txt",
+        "bytes": 214
+      },
+      "outcome": "success",
+      "evidence_source": "host_degraded_envelope",
+      "source_sequence": 5
+    },
+    {
+      "action": "transfer_file",
+      "timestamp": "2026-11-23T00:25:28.100197Z",
+      "host": "192.168.56.20",
+      "process": {},
+      "resource": {
+        "destination": "192.168.56.10:8080/s1-upload",
+        "filename": null
+      },
+      "outcome": "observed",
+      "evidence_source": "pcap_http_post",
+      "source_sequence": null
+    }
+  ],
+  "ground_truth_used_for_reconstruction": false
+}

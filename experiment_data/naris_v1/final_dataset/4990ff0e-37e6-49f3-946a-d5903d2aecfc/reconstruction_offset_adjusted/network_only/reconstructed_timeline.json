@@ -1,0 +1,33 @@
+{
+  "trial_id": "4990ff0e-37e6-49f3-946a-d5903d2aecfc",
+  "scenario_id": "S1",
+  "degradation_level_id": "L4",
+  "reconstruction_mode": "network_only",
+  "generated_at_utc": "2026-11-23T03:20:01.130275+00:00",
+  "event_count": 1,
+  "events": [
+    {
+      "action": "transfer_file",
+      "timestamp": "2026-11-23T00:15:12.214286Z",
+      "host": "192.168.56.20",
+      "process": {},
+      "resource": {
+        "destination": "192.168.56.10:8080/s1-upload",
+        "filename": null
+      },
+      "outcome": "observed",
+      "evidence_source": "pcap_http_post",
+      "source_sequence": null,
+      "timestamp_raw_pcap": "2026-11-23T00:26:15.603286Z",
+      "timestamp_adjustment_seconds": 663.389,
+      "timestamp_adjustment_status": "provisional_empirical_offset"
+    }
+  ],
+  "ground_truth_used_for_reconstruction": false,
+  "timestamp_adjustment": {
+    "status": "provisional_sensitivity_analysis",
+    "method": "subtract fixed empirically estimated offset from pcap_http_post event timestamps",
+    "offset_seconds": 663.389,
+    "raw_evidence_preserved": true
+  }
+}

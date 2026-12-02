@@ -44,8 +44,13 @@ venv/
 Thumbs.db
 
 # NARIS local experimental data
-experiment_data/*
 !experiment_data/README.md
 pilot_data/
 integrity_registry.json
 config/targets.json
+
+# Keep experimental datasets in version control
+!experiment_data/
+!experiment_data/naris_v1/
+!experiment_data/naris_v1/final_dataset/
+!experiment_data/naris_v1/final_dataset/**

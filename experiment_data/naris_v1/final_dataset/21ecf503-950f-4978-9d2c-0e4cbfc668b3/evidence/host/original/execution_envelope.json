@@ -1,0 +1,142 @@
+﻿{
+    "trial_id":  "21ecf503-950f-4978-9d2c-0e4cbfc668b3",
+    "experiment_id":  "21ecf503-950f-4978-9d2c-0e4cbfc668b3",
+    "scenario_id":  "S1",
+    "degradation_level_id":  "L3",
+    "run_id":  "270ac2e7-f29f-4926-8f85-e2b1d8045d17",
+    "source_ip":  "192.168.57.20",
+    "event_count":  5,
+    "events":  [
+                   {
+                       "event_id":  "640e9dc3-69ad-4bad-857e-800fb45b4fd1",
+                       "experiment_id":  "21ecf503-950f-4978-9d2c-0e4cbfc668b3",
+                       "scenario_id":  "S1",
+                       "degradation_level_id":  "L3",
+                       "run_id":  "270ac2e7-f29f-4926-8f85-e2b1d8045d17",
+                       "sequence":  1,
+                       "timestamp":  "2026-11-23T00:14:32.2399648Z",
+                       "action":  "create_test_file",
+                       "host":  "NARIS-Windows",
+                       "process":  {
+                                       "pid":  4604,
+                                       "name":  "powershell.exe",
+                                       "actual_host":  "NARIS-WIN"
+                                   },
+                       "resource":  {
+                                        "path":  "C:\\NARIS-Lab\\S1\\21ecf503-950f-4978-9d2c-0e4cbfc668b3\\naris_s1_21ecf503-950f-4978-9d2c-0e4cbfc668b3.txt",
+                                        "sha256":  "f334324b14bb806fdd88034e257b806fbbf357f3ec0c4ad148f787c6de64f4ca",
+                                        "bytes":  214
+                                    },
+                       "outcome":  "success",
+                       "details":  {
+                                       "method":  "WriteAllBytes",
+                                       "content_type":  "synthetic_lab_data"
+                                   }
+                   },
+                   {
+                       "event_id":  "da7ef971-c5d9-415c-879f-c4f4679fe8ae",
+                       "experiment_id":  "21ecf503-950f-4978-9d2c-0e4cbfc668b3",
+                       "scenario_id":  "S1",
+                       "degradation_level_id":  "L3",
+                       "run_id":  "270ac2e7-f29f-4926-8f85-e2b1d8045d17",
+                       "sequence":  2,
+                       "timestamp":  "2026-11-23T00:14:32.2676440Z",
+                       "action":  "access_file",
+                       "host":  "NARIS-Windows",
+                       "process":  {
+                                       "pid":  4604,
+                                       "name":  "powershell.exe",
+                                       "actual_host":  "NARIS-WIN"
+                                   },
+                       "resource":  {
+                                        "path":  "C:\\NARIS-Lab\\S1\\21ecf503-950f-4978-9d2c-0e4cbfc668b3\\naris_s1_21ecf503-950f-4978-9d2c-0e4cbfc668b3.txt",
+                                        "length":  214
+                                    },
+                       "outcome":  "success",
+                       "details":  {
+                                       "method":  "Get-Item",
+                                       "access":  "metadata"
+                                   }
+                   },
+                   {
+                       "event_id":  "dd169a0b-10fd-4621-ac8e-424d5a7122f4",
+                       "experiment_id":  "21ecf503-950f-4978-9d2c-0e4cbfc668b3",
+                       "scenario_id":  "S1",
+                       "degradation_level_id":  "L3",
+                       "run_id":  "270ac2e7-f29f-4926-8f85-e2b1d8045d17",
+                       "sequence":  3,
+                       "timestamp":  "2026-11-23T00:14:32.2712056Z",
+                       "action":  "read_file",
+                       "host":  "NARIS-Windows",
+                       "process":  {
+                                       "pid":  4604,
+                                       "name":  "powershell.exe",
+                                       "actual_host":  "NARIS-WIN"
+                                   },
+                       "resource":  {
+                                        "path":  "C:\\NARIS-Lab\\S1\\21ecf503-950f-4978-9d2c-0e4cbfc668b3\\naris_s1_21ecf503-950f-4978-9d2c-0e4cbfc668b3.txt",
+                                        "sha256":  "f334324b14bb806fdd88034e257b806fbbf357f3ec0c4ad148f787c6de64f4ca",
+                                        "bytes":  214
+                                    },
+                       "outcome":  "success",
+                       "details":  {
+                                       "method":  "ReadAllBytes",
+                                       "integrity_check":  "passed"
+                                   }
+                   },
+                   {
+                       "event_id":  "ea36b420-7d5d-4afd-be0f-5b17680e3c31",
+                       "experiment_id":  "21ecf503-950f-4978-9d2c-0e4cbfc668b3",
+                       "scenario_id":  "S1",
+                       "degradation_level_id":  "L3",
+                       "run_id":  "270ac2e7-f29f-4926-8f85-e2b1d8045d17",
+                       "sequence":  4,
+                       "timestamp":  "2026-11-23T00:14:32.4713107Z",
+                       "action":  "stage_file_transfer",
+                       "host":  "NARIS-Windows",
+                       "process":  {
+                                       "pid":  4604,
+                                       "name":  "powershell.exe",
+                                       "actual_host":  "NARIS-WIN"
+                                   },
+                       "resource":  {
+                                        "path":  "C:\\NARIS-Lab\\S1\\21ecf503-950f-4978-9d2c-0e4cbfc668b3\\staging\\naris_s1_21ecf503-950f-4978-9d2c-0e4cbfc668b3.txt",
+                                        "sha256":  "f334324b14bb806fdd88034e257b806fbbf357f3ec0c4ad148f787c6de64f4ca",
+                                        "bytes":  214
+                                    },
+                       "outcome":  "success",
+                       "details":  {
+                                       "method":  "WriteAllBytes",
+                                       "staging_copy_verified":  true
+                                   }
+                   },
+                   {
+                       "event_id":  "257ce514-1138-4cd0-bbcd-f654db85722b",
+                       "experiment_id":  "21ecf503-950f-4978-9d2c-0e4cbfc668b3",
+                       "scenario_id":  "S1",
+                       "degradation_level_id":  "L3",
+                       "run_id":  "270ac2e7-f29f-4926-8f85-e2b1d8045d17",
+                       "sequence":  5,
+                       "timestamp":  "2026-11-23T00:14:33.0628900Z",
+                       "action":  "transfer_file",
+                       "host":  "NARIS-Windows",
+                       "process":  {
+                                       "pid":  4604,
+                                       "name":  "powershell.exe",
+                                       "actual_host":  "NARIS-WIN"
+                                   },
+                       "resource":  {
+                                        "destination":  "http://192.168.56.10:8080/s1-upload",
+                                        "sha256":  "f334324b14bb806fdd88034e257b806fbbf357f3ec0c4ad148f787c6de64f4ca",
+                                        "filename":  "naris_s1_21ecf503-950f-4978-9d2c-0e4cbfc668b3.txt",
+                                        "bytes":  214
+                                    },
+                       "outcome":  "success",
+                       "details":  {
+                                       "integrity_verified":  true,
+                                       "protocol":  "HTTP",
+                                       "receiver_status":  "received_and_verified"
+                                   }
+                   }
+               ]
+}

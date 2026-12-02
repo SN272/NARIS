@@ -1,0 +1,24 @@
+{
+  "trial_id": "c2f748fa-4ebc-443b-bca4-b9e83b347fe6",
+  "scenario_id": "S1",
+  "degradation_level_id": "L4",
+  "reconstruction_mode": "network_only",
+  "generated_at_utc": "2026-11-23T02:23:36.615279+00:00",
+  "event_count": 1,
+  "events": [
+    {
+      "action": "transfer_file",
+      "timestamp": "2026-11-23T00:26:28.387680Z",
+      "host": "192.168.56.20",
+      "process": {},
+      "resource": {
+        "destination": "192.168.56.10:8080/s1-upload",
+        "filename": null
+      },
+      "outcome": "observed",
+      "evidence_source": "pcap_http_post",
+      "source_sequence": null
+    }
+  ],
+  "ground_truth_used_for_reconstruction": false
+}

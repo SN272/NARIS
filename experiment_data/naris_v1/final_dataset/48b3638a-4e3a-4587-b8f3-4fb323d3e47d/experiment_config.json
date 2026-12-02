@@ -1,0 +1,24 @@
+{
+    "experiment_id": "48b3638a-4e3a-4587-b8f3-4fb323d3e47d",
+    "design_version": "1.0",
+    "scenario_id": "S1",
+    "degradation_level_id": "L0",
+    "degradation_level_name": "Baseline",
+    "repetition": 8,
+    "reconstruction_modes": [
+        "host_only",
+        "network_only",
+        "combined"
+    ],
+    "random_seed": 2027,
+    "ground_truth_location": "ground_truth",
+    "ground_truth_access": "evaluation_only",
+    "evidence_policy": {
+        "host_evidence": "Collected from the Windows incident execution system.",
+        "network_evidence": "Captured independently by Kali Linux.",
+        "original_evidence_preserved": true,
+        "degradation_target": "Copies of host evidence only.",
+        "network_evidence_degraded": false,
+        "ground_truth_degraded": false
+    }
+}

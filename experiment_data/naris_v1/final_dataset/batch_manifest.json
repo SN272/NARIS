@@ -1,0 +1,474 @@
+{
+    "batch_id": "2a737118-2572-4917-92ff-bf125fa5ce3a",
+    "project": "NARIS",
+    "dataset_role": "research_trial",
+    "design_version": "1.0",
+    "version": "NARIS-v1.0",
+    "scenario_scope": [
+        "S1"
+    ],
+    "created_at": "2026-11-22T20:21:24.038605+00:00",
+    "status": "prepared",
+    "planned_trials": 50,
+    "created_trials": 50,
+    "failed_trials": 0,
+    "expected_reconstruction_runs": 150,
+    "reconstruction_modes": [
+        "host_only",
+        "network_only",
+        "combined"
+    ],
+    "trials": [
+        {
+            "trial_id": "05bab8e8-3e6c-4816-bf55-771967103f97",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L0",
+            "degradation_level_name": "Baseline",
+            "repetition": 1,
+            "status": "planned"
+        },
+        {
+            "trial_id": "5fd93520-c577-4fdf-920c-35f246ee2d1a",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L0",
+            "degradation_level_name": "Baseline",
+            "repetition": 2,
+            "status": "planned"
+        },
+        {
+            "trial_id": "84c4e04b-0ae3-4ec3-97de-23fb846c092f",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L0",
+            "degradation_level_name": "Baseline",
+            "repetition": 3,
+            "status": "planned"
+        },
+        {
+            "trial_id": "eff578e4-b78c-4977-afa4-3bbb7ae485ed",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L0",
+            "degradation_level_name": "Baseline",
+            "repetition": 4,
+            "status": "planned"
+        },
+        {
+            "trial_id": "5443b382-a8e3-446f-b2c0-17f671d20a46",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L0",
+            "degradation_level_name": "Baseline",
+            "repetition": 5,
+            "status": "planned"
+        },
+        {
+            "trial_id": "7d760403-2d6d-42cd-b9c6-0717d9961985",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L0",
+            "degradation_level_name": "Baseline",
+            "repetition": 6,
+            "status": "planned"
+        },
+        {
+            "trial_id": "81666ed6-e70b-4874-808e-58318dbdecc4",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L0",
+            "degradation_level_name": "Baseline",
+            "repetition": 7,
+            "status": "planned"
+        },
+        {
+            "trial_id": "48b3638a-4e3a-4587-b8f3-4fb323d3e47d",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L0",
+            "degradation_level_name": "Baseline",
+            "repetition": 8,
+            "status": "planned"
+        },
+        {
+            "trial_id": "4f6d3a47-1276-4dbf-ae45-c6bb5877787f",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L0",
+            "degradation_level_name": "Baseline",
+            "repetition": 9,
+            "status": "planned"
+        },
+        {
+            "trial_id": "1758fa20-08b2-4e73-a243-d7dd463a72e6",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L0",
+            "degradation_level_name": "Baseline",
+            "repetition": 10,
+            "status": "planned"
+        },
+        {
+            "trial_id": "27cede8c-e84e-498d-990a-dda2a9bdf27e",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L1",
+            "degradation_level_name": "Low",
+            "repetition": 1,
+            "status": "planned"
+        },
+        {
+            "trial_id": "0e6e7c35-d482-4ce5-90d3-238a692beb1d",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L1",
+            "degradation_level_name": "Low",
+            "repetition": 2,
+            "status": "planned"
+        },
+        {
+            "trial_id": "23bf6c49-f0e5-4da3-b157-5e2aa6763c4a",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L1",
+            "degradation_level_name": "Low",
+            "repetition": 3,
+            "status": "planned"
+        },
+        {
+            "trial_id": "fa026683-7c81-41e3-86dc-fe6b4d9df6d6",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L1",
+            "degradation_level_name": "Low",
+            "repetition": 4,
+            "status": "planned"
+        },
+        {
+            "trial_id": "ffe6c84e-1d20-4ff7-8443-7648481cb33f",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L1",
+            "degradation_level_name": "Low",
+            "repetition": 5,
+            "status": "planned"
+        },
+        {
+            "trial_id": "691eb2bf-9937-40d4-b2ed-0ca265518b3d",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L1",
+            "degradation_level_name": "Low",
+            "repetition": 6,
+            "status": "planned"
+        },
+        {
+            "trial_id": "4847f287-a42f-44f7-b064-e7c63e7781e7",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L1",
+            "degradation_level_name": "Low",
+            "repetition": 7,
+            "status": "planned"
+        },
+        {
+            "trial_id": "0c2047f0-d776-4fa6-b832-58b1349fb2af",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L1",
+            "degradation_level_name": "Low",
+            "repetition": 8,
+            "status": "planned"
+        },
+        {
+            "trial_id": "3efac532-0b3e-4eab-9bfe-672253f13ae3",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L1",
+            "degradation_level_name": "Low",
+            "repetition": 9,
+            "status": "planned"
+        },
+        {
+            "trial_id": "043a29c3-b5a0-48b8-8595-93b9d49eb8e2",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L1",
+            "degradation_level_name": "Low",
+            "repetition": 10,
+            "status": "planned"
+        },
+        {
+            "trial_id": "d5dd5dc8-4969-48d2-a10f-8288c421fb92",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L2",
+            "degradation_level_name": "Moderate",
+            "repetition": 1,
+            "status": "planned"
+        },
+        {
+            "trial_id": "fa9cc263-043f-4ec1-965f-61bea1ec4a7c",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L2",
+            "degradation_level_name": "Moderate",
+            "repetition": 2,
+            "status": "planned"
+        },
+        {
+            "trial_id": "5380c56d-548b-4365-afe7-65fd2b285add",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L2",
+            "degradation_level_name": "Moderate",
+            "repetition": 3,
+            "status": "planned"
+        },
+        {
+            "trial_id": "b16e78ae-b0e5-4b38-845d-7e719e109c7a",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L2",
+            "degradation_level_name": "Moderate",
+            "repetition": 4,
+            "status": "planned"
+        },
+        {
+            "trial_id": "f92f9ba8-a8bb-46ea-8e03-b4bd52d47101",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L2",
+            "degradation_level_name": "Moderate",
+            "repetition": 5,
+            "status": "planned"
+        },
+        {
+            "trial_id": "cc95c3be-6383-465f-ba69-6d2c9a71f791",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L2",
+            "degradation_level_name": "Moderate",
+            "repetition": 6,
+            "status": "planned"
+        },
+        {
+            "trial_id": "dd22feb9-bd8a-4b77-8d81-b712ca60a494",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L2",
+            "degradation_level_name": "Moderate",
+            "repetition": 7,
+            "status": "planned"
+        },
+        {
+            "trial_id": "9fde3759-6c7d-4838-a527-11331750a4c5",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L2",
+            "degradation_level_name": "Moderate",
+            "repetition": 8,
+            "status": "planned"
+        },
+        {
+            "trial_id": "1bbfaa2f-d896-47ac-8465-e362bc0f17a7",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L2",
+            "degradation_level_name": "Moderate",
+            "repetition": 9,
+            "status": "planned"
+        },
+        {
+            "trial_id": "8fd36a0b-1326-4781-a122-3f7f6db0b326",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L2",
+            "degradation_level_name": "Moderate",
+            "repetition": 10,
+            "status": "planned"
+        },
+        {
+            "trial_id": "92d5a0b6-4191-4bf0-8a65-b8db371b38f8",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L3",
+            "degradation_level_name": "High",
+            "repetition": 1,
+            "status": "planned"
+        },
+        {
+            "trial_id": "0604d2a1-54cf-4ac9-a6cd-3ff965646199",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L3",
+            "degradation_level_name": "High",
+            "repetition": 2,
+            "status": "planned"
+        },
+        {
+            "trial_id": "43723ac0-043a-46e6-a18b-2520d34c7dc8",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L3",
+            "degradation_level_name": "High",
+            "repetition": 3,
+            "status": "planned"
+        },
+        {
+            "trial_id": "3a68f8aa-c5f7-4738-8b27-34d2536c5c07",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L3",
+            "degradation_level_name": "High",
+            "repetition": 4,
+            "status": "planned"
+        },
+        {
+            "trial_id": "21ecf503-950f-4978-9d2c-0e4cbfc668b3",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L3",
+            "degradation_level_name": "High",
+            "repetition": 5,
+            "status": "planned"
+        },
+        {
+            "trial_id": "58dd2535-a746-4817-aea4-45955547f57d",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L3",
+            "degradation_level_name": "High",
+            "repetition": 6,
+            "status": "planned"
+        },
+        {
+            "trial_id": "f83b7df4-e9eb-4f9d-8429-d8a8e722afc5",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L3",
+            "degradation_level_name": "High",
+            "repetition": 7,
+            "status": "planned"
+        },
+        {
+            "trial_id": "786f455a-4678-4fad-9364-79eb92509c5f",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L3",
+            "degradation_level_name": "High",
+            "repetition": 8,
+            "status": "planned"
+        },
+        {
+            "trial_id": "d62bca9a-7fcf-404e-b91b-0a12e501d732",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L3",
+            "degradation_level_name": "High",
+            "repetition": 9,
+            "status": "planned"
+        },
+        {
+            "trial_id": "fe5a32ff-72ff-445a-9900-17e503a4ca35",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L3",
+            "degradation_level_name": "High",
+            "repetition": 10,
+            "status": "planned"
+        },
+        {
+            "trial_id": "bc3779a1-8348-460f-b0c3-fe6b5d4c7823",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L4",
+            "degradation_level_name": "Severe",
+            "repetition": 1,
+            "status": "planned"
+        },
+        {
+            "trial_id": "c4439e6e-7660-4505-af1a-6541dd766bc7",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L4",
+            "degradation_level_name": "Severe",
+            "repetition": 2,
+            "status": "planned"
+        },
+        {
+            "trial_id": "b8b31b31-d757-429d-86c1-4f084077ace4",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L4",
+            "degradation_level_name": "Severe",
+            "repetition": 3,
+            "status": "planned"
+        },
+        {
+            "trial_id": "4990ff0e-37e6-49f3-946a-d5903d2aecfc",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L4",
+            "degradation_level_name": "Severe",
+            "repetition": 4,
+            "status": "planned"
+        },
+        {
+            "trial_id": "12e93369-63fc-4ab2-b090-7c4b06d92879",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L4",
+            "degradation_level_name": "Severe",
+            "repetition": 5,
+            "status": "planned"
+        },
+        {
+            "trial_id": "a419af50-b38a-4181-8ce2-6c6938e46f58",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L4",
+            "degradation_level_name": "Severe",
+            "repetition": 6,
+            "status": "planned"
+        },
+        {
+            "trial_id": "c2f748fa-4ebc-443b-bca4-b9e83b347fe6",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L4",
+            "degradation_level_name": "Severe",
+            "repetition": 7,
+            "status": "planned"
+        },
+        {
+            "trial_id": "e7f3c686-da1f-4ff9-adb4-e22371991fab",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L4",
+            "degradation_level_name": "Severe",
+            "repetition": 8,
+            "status": "planned"
+        },
+        {
+            "trial_id": "ff5e1d56-f5ac-4b6e-b700-aa06b922a32a",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L4",
+            "degradation_level_name": "Severe",
+            "repetition": 9,
+            "status": "planned"
+        },
+        {
+            "trial_id": "f0e5e62a-dae5-4dcb-9a11-30c58e2aee85",
+            "scenario_id": "S1",
+            "scenario_name": "Unauthorized File Access and Simulated Exfiltration",
+            "degradation_level_id": "L4",
+            "degradation_level_name": "Severe",
+            "repetition": 10,
+            "status": "planned"
+        }
+    ],
+    "completed_at": "2026-11-22T20:21:24.306463+00:00"
+}

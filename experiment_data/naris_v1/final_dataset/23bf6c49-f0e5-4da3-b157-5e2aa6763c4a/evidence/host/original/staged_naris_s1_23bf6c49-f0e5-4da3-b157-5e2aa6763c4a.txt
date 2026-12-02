@@ -1,0 +1,6 @@
+NARIS S1 controlled synthetic transfer file
+trial_id=23bf6c49-f0e5-4da3-b157-5e2aa6763c4a
+scenario_id=S1
+degradation_level=L1
+run_id=bcda4cce-f20f-4d3d-b5bf-0db58b6d1331
+This file contains synthetic lab data only.

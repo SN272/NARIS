@@ -1,0 +1,23 @@
+﻿{
+    "trial_id":  "43723ac0-043a-46e6-a18b-2520d34c7dc8",
+    "scenario_id":  "S1",
+    "degradation_level_id":  "L3",
+    "applied_at_utc":  "2026-11-23T00:14:26.4086164Z",
+    "evidence_policy":  "Original Windows execution outputs and ground truth remain unchanged; degradation is applied only to copies.",
+    "operations":  [
+                       "L1: removed staged-file copy from degraded evidence set",
+                       "L2: shifted copied source-file LastWriteTimeUtc by +30 days",
+                       "L3: removed stage_file_transfer record from degraded envelope copy"
+                   ],
+    "original_sha256":  {
+                            "staged_naris_s1_43723ac0-043a-46e6-a18b-2520d34c7dc8.txt":  "7ab9c198c4fadf95d729386ae258ff06bd5a30fb8c2ad4fc56e5311280793fcb",
+                            "naris_s1_43723ac0-043a-46e6-a18b-2520d34c7dc8.txt":  "7ab9c198c4fadf95d729386ae258ff06bd5a30fb8c2ad4fc56e5311280793fcb",
+                            "execution_envelope.json":  "8029bc3e85c72a5ebb0615648488d7b5a533e7f3158ee90f45b8abd42b349baf"
+                        },
+    "degraded_sha256":  {
+                            "execution_envelope.json":  "dd2ab22c2388a7f5d999e97778acc9be3cc6507000adc0b62eb23690382362ac",
+                            "naris_s1_43723ac0-043a-46e6-a18b-2520d34c7dc8.txt":  "7ab9c198c4fadf95d729386ae258ff06bd5a30fb8c2ad4fc56e5311280793fcb"
+                        },
+    "original_execution_envelope":  "C:\\NARIS-Lab\\S1\\43723ac0-043a-46e6-a18b-2520d34c7dc8\\execution_envelope.json",
+    "degraded_execution_envelope":  "C:\\NARIS-Lab\\S1\\research_evidence\\43723ac0-043a-46e6-a18b-2520d34c7dc8\\degraded\\execution_envelope.json"
+}

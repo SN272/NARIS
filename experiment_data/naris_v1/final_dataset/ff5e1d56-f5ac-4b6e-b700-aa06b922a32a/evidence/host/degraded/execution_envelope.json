@@ -1,0 +1,116 @@
+﻿{
+    "trial_id":  "ff5e1d56-f5ac-4b6e-b700-aa06b922a32a",
+    "experiment_id":  "ff5e1d56-f5ac-4b6e-b700-aa06b922a32a",
+    "scenario_id":  "S1",
+    "degradation_level_id":  "L4",
+    "run_id":  "571a5527-1ee3-4c97-b295-44b41c3e37a7",
+    "source_ip":  "192.168.57.20",
+    "event_count":  4,
+    "events":  [
+                   {
+                       "event_id":  "f972ebd2-665f-4a42-a6ec-193ac9d7eef3",
+                       "experiment_id":  "ff5e1d56-f5ac-4b6e-b700-aa06b922a32a",
+                       "scenario_id":  "S1",
+                       "degradation_level_id":  "L4",
+                       "run_id":  "571a5527-1ee3-4c97-b295-44b41c3e37a7",
+                       "sequence":  1,
+                       "timestamp":  "2026-11-22T18:15:32.0239656+00:00",
+                       "action":  "create_test_file",
+                       "host":  "NARIS-Windows",
+                       "process":  {
+                                       "pid":  2072,
+                                       "name":  "powershell.exe",
+                                       "actual_host":  "NARIS-WIN"
+                                   },
+                       "resource":  {
+                                        "path":  "C:\\NARIS-Lab\\S1\\ff5e1d56-f5ac-4b6e-b700-aa06b922a32a\\naris_s1_ff5e1d56-f5ac-4b6e-b700-aa06b922a32a.txt",
+                                        "sha256":  "5e4d8ea123cc20c87a86cecffd539a9a430fcd3aafbafe920279673633ad0ef9",
+                                        "bytes":  214
+                                    },
+                       "outcome":  "success",
+                       "details":  {
+                                       "method":  "WriteAllBytes",
+                                       "content_type":  "synthetic_lab_data"
+                                   }
+                   },
+                   {
+                       "event_id":  "29d69fe8-02dd-419d-9ade-ad0d878b45e6",
+                       "experiment_id":  "ff5e1d56-f5ac-4b6e-b700-aa06b922a32a",
+                       "scenario_id":  "S1",
+                       "degradation_level_id":  "L4",
+                       "run_id":  "571a5527-1ee3-4c97-b295-44b41c3e37a7",
+                       "sequence":  2,
+                       "timestamp":  "2026-11-22T18:15:32.0429892+00:00",
+                       "action":  "access_file",
+                       "host":  "NARIS-Windows",
+                       "process":  {
+                                       "pid":  2072,
+                                       "name":  "powershell.exe",
+                                       "actual_host":  "NARIS-WIN"
+                                   },
+                       "resource":  {
+                                        "path":  "C:\\NARIS-Lab\\S1\\ff5e1d56-f5ac-4b6e-b700-aa06b922a32a\\naris_s1_ff5e1d56-f5ac-4b6e-b700-aa06b922a32a.txt",
+                                        "length":  214
+                                    },
+                       "outcome":  "success",
+                       "details":  {
+                                       "method":  "Get-Item",
+                                       "access":  "metadata"
+                                   }
+                   },
+                   {
+                       "event_id":  "0b269319-2d84-43ae-b7f4-599c4ba009e0",
+                       "experiment_id":  "ff5e1d56-f5ac-4b6e-b700-aa06b922a32a",
+                       "scenario_id":  "S1",
+                       "degradation_level_id":  "L4",
+                       "run_id":  "571a5527-1ee3-4c97-b295-44b41c3e37a7",
+                       "sequence":  3,
+                       "timestamp":  "2026-11-22T18:15:32.0450848+00:00",
+                       "action":  "read_file",
+                       "host":  "NARIS-Windows",
+                       "process":  {
+                                       "pid":  2072,
+                                       "name":  "powershell.exe",
+                                       "actual_host":  "NARIS-WIN"
+                                   },
+                       "resource":  {
+                                        "path":  "C:\\NARIS-Lab\\S1\\ff5e1d56-f5ac-4b6e-b700-aa06b922a32a\\naris_s1_ff5e1d56-f5ac-4b6e-b700-aa06b922a32a.txt",
+                                        "sha256":  "5e4d8ea123cc20c87a86cecffd539a9a430fcd3aafbafe920279673633ad0ef9",
+                                        "bytes":  214
+                                    },
+                       "outcome":  "success",
+                       "details":  {
+                                       "method":  "ReadAllBytes",
+                                       "integrity_check":  "passed"
+                                   }
+                   },
+                   {
+                       "event_id":  "dae854b8-03d7-43bb-9263-4083beec9343",
+                       "experiment_id":  "ff5e1d56-f5ac-4b6e-b700-aa06b922a32a",
+                       "scenario_id":  "S1",
+                       "degradation_level_id":  "L4",
+                       "run_id":  "571a5527-1ee3-4c97-b295-44b41c3e37a7",
+                       "sequence":  5,
+                       "timestamp":  "2026-11-22T18:15:32.7102694+00:00",
+                       "action":  "transfer_file",
+                       "host":  "NARIS-Windows",
+                       "process":  {
+                                       "pid":  2072,
+                                       "name":  "powershell.exe",
+                                       "actual_host":  "NARIS-WIN"
+                                   },
+                       "resource":  {
+                                        "destination":  "http://192.168.56.10:8080/s1-upload",
+                                        "sha256":  "5e4d8ea123cc20c87a86cecffd539a9a430fcd3aafbafe920279673633ad0ef9",
+                                        "filename":  "naris_s1_ff5e1d56-f5ac-4b6e-b700-aa06b922a32a.txt",
+                                        "bytes":  214
+                                    },
+                       "outcome":  "success",
+                       "details":  {
+                                       "integrity_verified":  true,
+                                       "protocol":  "HTTP",
+                                       "receiver_status":  "received_and_verified"
+                                   }
+                   }
+               ]
+}
